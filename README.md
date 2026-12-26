@@ -11,6 +11,8 @@ flooded buildings, roads, trees, and more.
 
 ## Project Details
 
+**Project type:** Individual project, independently implemented by Tulasi Pardhasaradhi.
+
 | | |
 |---|---|
 | **Dataset** | FloodNet Challenge @ EARTHVISION 2021 — Track 1 |
